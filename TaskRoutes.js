@@ -1,7 +1,7 @@
 const router = require('express').Router()
 const TaskModel = require('./TasksModel')
 
-router.get('/', (req, res) => {
+router.get('/hi', (req, res) => {
     res.send("HELLO FROM SERVER")
 }
 // CREATE
