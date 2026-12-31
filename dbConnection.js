@@ -1,6 +1,6 @@
 const mongoose = require('mongoose')
 
-mongoose.connect(process.env.DB_ATLAS)
+mongoose.connect(process.env.MONGO_URI)
     .then(() => {
         console.log("DATABASE CONNECTED SUCCESSFULLY")
     })
