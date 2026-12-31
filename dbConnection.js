@@ -1,6 +1,6 @@
 const mongoose = require('mongoose')
 
-mongoose.connect(process.env.MONGO_URI)
+mongoose.connect("mongodb://192.168.55.11:27017/workshop")
     .then(() => {
         console.log("DATABASE CONNECTED SUCCESSFULLY")
     })
