@@ -3,7 +3,7 @@ const TaskModel = require('./TasksModel')
 
 router.get('/hi', (req, res) => {
     res.send("HELLO FROM SERVER")
-}
+})
 // CREATE
 router.post('/addtask', (req, res) => {
     TaskModel.create({
